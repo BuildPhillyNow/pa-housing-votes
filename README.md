@@ -1,5 +1,7 @@
 # pa-housing-votes
 
+Public site for PA Housing Votes (Build Philly Now). The record of memos, bills and votes is harvested in the CPUF repo (phila-urban-future/pa-legislature-data); this site consumes it for advocacy. Our working calls, review queues and unpublished memos live in a private companion repo; the only piece of them published here is the generated `src/data/memos/memos-feed-2027.json`.
+
 Interactive map showing how every member of the PA House Housing &
 Urban Affairs committee voted on state zoning reform bills, alongside
 each district's partisan and municipal composition.
